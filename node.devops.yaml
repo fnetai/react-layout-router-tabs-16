@@ -1,0 +1,7 @@
+targets:
+  - name: npm
+    enabled: true
+    deploy:
+      params:
+        name: "@flownet/react-layout-routered-tabs-16"
+        version: "0.1.0"

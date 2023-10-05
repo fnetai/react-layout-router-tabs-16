@@ -1,0 +1,5 @@
+name: react-layout-routered-tabs-16
+features:
+  form: true
+  react_version: 16
+  app_library_enabled: true
