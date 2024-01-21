@@ -13,10 +13,11 @@ function RouteredTabs({ children }) {
     const navigate = useNavigate();
 
     React.useEffect(() => {
-        if (location.pathname === '/') {
-            navigate(children[0].props.path);
-        }
-    }, [location, navigate, children]);
+      if (location.pathname === '/') {
+        const child = children[0];
+        if (child) navigate(child.props.path);
+      }
+    }, [location.pathname]);
 
     return (
         <React.Fragment>

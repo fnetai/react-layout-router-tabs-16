@@ -1,6 +1,14 @@
 name: react-layout-routered-tabs-16
+npm::name: "@flownet/react-layout-routered-tabs-16"
+s::repo.url: https://gitlab.com/fnetai/react-layout-routered-tabs-16.git
+
 features:
   form: true
-  css: true
   react_version: 16
-  app_library_enabled: true
+  css: true
+  cli: false
+  terser: true
+  
+# dependencies:
+#   - package: react-router-dom
+#     version: ^5.3

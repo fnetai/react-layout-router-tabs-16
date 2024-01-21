@@ -1,10 +1,6 @@
 targets:
   - name: npm
     enabled: true
-    deploy:
-      params:
-        name: "@flownet/react-layout-routered-tabs-16"
-        version: 0.1.2
-    build:
-      id: 9xj7U6JLw0-Qi5vc9s8TTTY-
-      ts: 1696596415651
+    params:
+      name: "@flownet/react-layout-routered-tabs-16"
+      version: 0.1.3
