@@ -3,4 +3,9 @@ targets:
     enabled: true
     params:
       name: "@flownet/react-layout-routered-tabs-16"
-      version: 0.1.3
+      version: 0.1.4
+  - name: fnet-package
+    enabled: true
+    params:
+      name: "@flownet/react-layout-routered-tabs-16"
+      version: 0.1.4
