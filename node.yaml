@@ -6,13 +6,11 @@ s::repo.url: https://gitlab.com/fnetai/react-layout-routered-tabs-16.git
 features:
   react_version: 16
 
-  css: true
   cli: false
-  terser: true
   app: false
 
   t::dev::app: true
-  t::dev::terser: false
+  t::dev::css: true
 
 dependencies:
   - package: react-router-dom

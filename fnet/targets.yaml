@@ -1,13 +1,13 @@
 npm-publish:
   type: npm
   enabled: true
-  version: 0.2.2
+  version: 0.2.3
   params:
     name: "@flownet/react-layout-routered-tabs-16"
 
 npm-publish-2:
   type: npm
   enabled: true
-  version: 0.2.2
+  version: 0.2.3
   params:
     name: "@fnet/router-tabs-16"
