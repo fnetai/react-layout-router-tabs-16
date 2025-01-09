@@ -1,0 +1,40 @@
+$schema: "https://json-schema.org/draft/2020-12/schema"
+type: object
+properties:
+  RouterTab:
+    type: object
+    properties:
+      children:
+        description: Child components or elements of the RouterTab component.
+        type: array
+        items:
+          type: object
+  RouterTabs:
+    type: object
+    description: Component that sets up a navigation tab system using HashRouter.
+    properties:
+      children:
+        description: An array of RouterTab components to be used as tabs.
+        type: array
+        items:
+          $ref: '#/$defs/RouterTabChild'
+$defs:
+  RouterTabChild:
+    type: object
+    properties:
+      props:
+        type: object
+        properties:
+          path:
+            type: string
+            description: The path used for routing.
+          title:
+            type: string
+            description: Optional title for the tab. If not provided, the path is used.
+        required:
+          - path
+    required:
+      - props
+required:
+  - RouterTab
+  - RouterTabs

@@ -2,13 +2,14 @@ import React from 'react';
 import Paper from '@material-ui/core/Paper';
 import Tabs from '@material-ui/core/Tabs';
 import Tab from '@material-ui/core/Tab';
+
 import { HashRouter as Router, Routes, Route, Link, useLocation, useNavigate } from 'react-router-dom';
 
-function RouteredTab({ children }) {
+function RouterTab({ children }) {
   return <>{children}</>;
 }
 
-function RouteredTabs({ children }) {
+function RouterTabsInternal({ children }) {
   const location = useLocation();
   const navigate = useNavigate();
 
@@ -47,13 +48,14 @@ function RouteredTabs({ children }) {
   );
 }
 
-function RouterContainer(props) {
+function RouterTabs(props) {
   return (
     <Router>
-      <RouteredTabs {...props} />
+      <RouterTabsInternal {...props} />
     </Router>
   );
 }
 
-export { RouterContainer as RouteredTabs, RouteredTab };
-export default null;
+export { RouterTabs, RouterTab };
+
+export default RouterTabs;
