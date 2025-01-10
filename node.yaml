@@ -1,6 +1,6 @@
-name: react-layout-routered-tabs-16
+name: react-layout-router-tabs-16
 
-npm::name: "@flownet/react-layout-routered-tabs-16"
+npm::name: "@fnet/react-layout-router-tabs-16"
 s::repo.url: https://gitlab.com/fnetai/react-layout-routered-tabs-16.git
 
 features:

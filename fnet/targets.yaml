@@ -3,4 +3,4 @@ npm-publish:
   enabled: true
   version: 0.2.3
   params:
-    name: "@flownet/react-layout-routered-tabs-16"
+    name: "@fnet/react-layout-router-tabs-16"
