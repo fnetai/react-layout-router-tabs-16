@@ -4,6 +4,7 @@ npm::name: "@fnet/react-layout-router-tabs-16"
 s::repo.url: https://github.com/fnetai/react-layout-router-tabs-16.git
 
 features:
+  s::runtime.type: bun
   react_version: 16
 
   cli: false
